@@ -1,0 +1,20 @@
+{
+  "name": "gidgethub",
+  "package": "gidgethub",
+  "version": "1.0.0",
+  "title": "مكتبة gidgethub — مكتبة gidgethub للغة APL للغة APL",
+  "description": "مكتبة gidgethub للغة APL. كلمات عربية للغة APL تلف حزمة gidgethub.",
+  "entry": "gidgethub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gidgethub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gidgethub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gidgethub"
+}
