@@ -3,7 +3,7 @@
  "package": "gidgethub",
  "version": "1.0.0",
  "title": "مكتبة gidgethub للغة APL",
- "description": "مكتبة gidgethub للغة APL. كلمات عربية للغة APL تلف حزمة gidgethub.",
+ "description": "استدعاء GitHub بشكل غير متزامن بأسماء عربية: أخطاء HTTP ورموز التطبيقات.",
  "entry": "gidgethub_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
